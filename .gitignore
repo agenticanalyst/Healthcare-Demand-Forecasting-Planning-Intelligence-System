@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Large model files
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+data/forecasts/prophet_forecasts.csv
+data/forecasts/prophet_metrics.csv
+data/forecasts/resource_alerts.csv

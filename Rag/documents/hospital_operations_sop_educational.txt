@@ -1,0 +1,122 @@
+HOSPITAL OPERATIONS SOP Educational Demonstration Document Version: 1.0
+Document status: Illustrative / Synthetic Scope: Fictional hospital
+operations planning only
+
+IMPORTANT NOTICE This document is created for an educational RAG
+software demonstration. It is not an approved hospital policy, clinical
+protocol, emergency procedure, or substitute for local laws,
+professional judgement, or institutional guidance. Real hospitals must
+use their own reviewed and approved policies.
+
+SECTION 1: BED CAPACITY MONITORING
+
+Purpose To describe an illustrative process for reviewing bed
+availability and escalating potential capacity pressure.
+
+Illustrative process 1. Review the current bed occupancy and the number
+of beds that are staffed and available. 2. Compare expected admissions
+with the capacity information supplied by the hospital’s authorized
+operations team. 3. Check whether beds are temporarily unavailable
+because of cleaning, maintenance, isolation requirements, or other
+locally defined reasons. 4. Record the date, reporting period, source of
+the capacity figures, and any assumptions. 5. If projected demand
+appears close to or above the locally approved threshold, notify the
+designated operations lead for human review. 6. Do not assign, reserve,
+or transfer a patient based only on an AI-generated forecast.
+
+Records to retain - Reporting date and period - Total capacity and
+staffed capacity, with source - Expected admissions and forecast
+horizon - Identified constraints and assumptions - Name or role of the
+person who reviewed the information - Follow-up decision and timestamp
+
+SECTION 2: STAFFING AND SHIFT PLANNING
+
+Purpose To describe an illustrative method for comparing forecast
+workload with staffing assumptions.
+
+Illustrative process 1. Review forecast OPD visits, admissions, and
+laboratory workload for the relevant period. 2. Obtain current staffing
+availability from an authorized and up-to-date roster. 3. Compare
+workload estimates with locally approved staffing rules and
+role-specific requirements. 4. Record any gap as a planning signal, not
+as an instruction to change a roster. 5. Refer possible staffing gaps to
+the authorized staffing manager. 6. A qualified manager must review
+skill mix, staff availability, leave, shift rules, and applicable
+requirements before any roster change.
+
+Records to retain - Forecast period and workload measures - Source and
+timestamp of staffing availability - Staffing assumptions and
+calculation method - Potential gaps and human reviewer - Approved
+follow-up actions
+
+SECTION 3: LABORATORY WORKLOAD MONITORING
+
+Purpose To describe an illustrative process for reviewing expected
+laboratory workload.
+
+Illustrative process 1. Review forecast test volumes by week and, where
+available, by day. 2. Confirm the current operating capacity and
+technician availability with the laboratory’s authorized team. 3.
+Consider equipment availability, test complexity, operating hours,
+quality-control requirements, and local workflow constraints. 4. Flag a
+possible workload-capacity mismatch for review by the laboratory
+supervisor. 5. Do not use a forecast to prioritize, delay, cancel, or
+interpret an individual patient’s test. 6. Any operational response must
+be decided by authorized laboratory personnel under approved local
+procedures.
+
+Records to retain - Forecast test volume and period - Source of capacity
+and staffing figures - Equipment or workflow constraints reported -
+Reviewer and review date - Follow-up decision
+
+SECTION 4: PATIENT ADMISSION AND DEMAND PLANNING
+
+Purpose To describe an illustrative process for using aggregate demand
+forecasts in operational planning.
+
+Illustrative process 1. Review aggregate demand forecasts alongside
+recent operational information. 2. Confirm the forecast horizon and
+distinguish period totals from weekly or daily values. 3. Review
+forecast uncertainty, data quality, missing values, and known events
+that may affect demand. 4. Share planning insights with authorized
+operations personnel. 5. Do not use this document or an AI forecast to
+make an individual admission, discharge, triage, or treatment decision.
+6. Authorized clinical and operational staff remain responsible for all
+patient-level decisions.
+
+Records to retain - Forecast version and generation date - Forecast
+horizon and units - Data limitations and assumptions - Human review
+notes - Approved operational follow-up
+
+SECTION 5: RESOURCE ALLOCATION REVIEW
+
+Purpose To describe an illustrative review of aggregate resources such
+as beds, staffing, and laboratory capacity.
+
+Illustrative process 1. Collect the latest authorized capacity inputs
+for each resource category. 2. Review forecast demand and resource
+estimates together. 3. Identify possible pressure points and
+dependencies between resources. 4. Document uncertainty, assumptions,
+and any missing inputs. 5. Present findings to the designated human
+decision-maker. 6. Do not automatically purchase, allocate, schedule, or
+reassign resources based solely on AI output.
+
+SECTION 6: AI OUTPUT, SOURCE TRACEABILITY, AND HUMAN REVIEW
+
+1.  AI-generated answers must identify the source document and page or
+    section when available.
+2.  If no relevant source is retrieved, the system should say that the
+    available knowledge base does not contain a supported answer.
+3.  The system must not invent hospital policies, thresholds, contact
+    details, or clinical instructions.
+4.  Forecasts and capacity figures must be labelled with their source,
+    date, units, and assumptions.
+5.  Synthetic demonstration data must never be presented as real
+    hospital or patient data.
+6.  A designated human reviewer must validate information before any
+    operational action.
+7.  Any conflict between this illustrative document and an actual
+    approved institutional policy must be resolved in favour of the
+    institution’s approved policy, following its governance process.
+
+END OF DOCUMENT

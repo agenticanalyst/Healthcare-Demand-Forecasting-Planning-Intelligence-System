@@ -1,0 +1,5 @@
+hospital_id,forecast_opd,forecast_admissions,forecast_lab_tests,forecast_billing,peak_estimated_beds,peak_estimated_doctors,peak_estimated_lab_technicians
+PUNE_HOSPITAL_01,2514.0,386.0,5771.0,5732806.76,19,2,3
+PUNE_HOSPITAL_02,2209.0,283.0,4968.0,7366219.58,17,2,2
+PUNE_HOSPITAL_03,1413.0300000000002,195.0,3049.3999999999996,3842322.21,14,1,2
+PUNE_HOSPITAL_04,1156.5399999999997,124.0,2322.32,3579323.3000000003,10,1,1
