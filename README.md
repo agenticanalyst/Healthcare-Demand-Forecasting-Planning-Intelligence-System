@@ -583,7 +583,7 @@ python -m streamlit run dashboards/app.py
 **Saurabh Sen**
 
 - GitHub: [agenticanalyst](https://github.com/agenticanalyst)
-- Portfolio: [saurabh-portfolio-v2.vercel.app]()
+- Portfolio: [https://saurabh-sen-portfolio.vercel.app/]()
 - LinkedIn: [Saurabh Sen](https://www.linkedin.com/in/saurabh-sen-a25768330/)
 
 ---
